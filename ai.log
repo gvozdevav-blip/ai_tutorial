@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-17T17:22:43.121510+00:00", "level": "INFO", "file_name": "01_ask_ai.py", "event": "response_ok", "model": "deepseek/deepseek-v4.1-flash-1017", "latency_ms": 2594.99, "input_token": 86, "output_token": 181}
